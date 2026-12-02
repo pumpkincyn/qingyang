@@ -1,0 +1,33 @@
+{
+  "name": "轻氧 · 经期与减重助手",
+  "short_name": "轻氧",
+  "description": "经期记录与排卵预测、减重热量目标、三餐食谱、拍餐记热量、体重与运动记录。数据只存本机。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f7fb",
+  "theme_color": "#f3f7fb",
+  "categories": ["health", "lifestyle", "fitness"],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
